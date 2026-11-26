@@ -1,0 +1,86 @@
+
+/* Estilos generales de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef5ff;
+    margin: 0;
+    padding: 0;
+    color: #24344d;
+}
+
+/* Encabezado */
+header {
+    background-color: #245b9e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Contenido principal */
+main {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* Secciones de la página */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos */
+h2 {
+    color: #245b9e;
+}
+
+/* Fotografía */
+.foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #245b9e;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #b5c9e5;
+    border-radius: 6px;
+}
+
+/* Botón */
+button {
+    background-color: #245b9e;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #173e70;
+}
+
+/* Lista de amigos */
+li {
+    background-color: #eef5ff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+}

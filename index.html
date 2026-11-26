@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+</head>
+
+<body>
+
+    <!-- Encabezado de la página -->
+    <header>
+        <h1>¡Bienvenidos a mi página personal!</h1>
+        <p>Un pequeño espacio para conocerme</p>
+    </header>
+
+    <main>
+
+        <!-- Sección de información personal -->
+        <section class="perfil">
+
+            <h2>Sobre mí</h2>
+
+            <img src="/foto.jpg" alt="Mi fotografía" class="foto">
+
+            <h3>Maria Valentina Alvarez Yara</h3>
+
+            <p><strong>Edad:</strong> 22 años</p>
+
+            <p><strong>Mis hobbies:</strong></p>
+
+            <ul>
+                <li>Escuchar musica en coreano</li>
+                <li>Ver peliculas o series</li>
+                <li>Aprender sobre tecnologia</li>
+            </ul>
+
+        </section>
+
+        <!-- Sección para registrar amigos -->
+        <section class="amigos">
+
+            <h2>Mi lista de amigos</h2>
+
+            <p>Registra los datos de tus amigos en el siguiente formulario.</p>
+
+            <form id="friendForm">
+
+                <label for="nombre">Nombre:</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingrese el nombre"
+                    required
+                >
+
+                <label for="apellido">Apellido:</label>
+                <input
+                    type="text"
+                    id="apellido"
+                    placeholder="Ingrese el apellido"
+                    required
+                >
+
+                <label for="email">Correo electrónico:</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Ingrese el correo electrónico"
+                    required
+                >
+
+                <button type="submit">Guardar amigo</button>
+
+            </form>
+
+            <!-- Lista donde aparecerán los amigos -->
+            <h2>Amigos registrados</h2>
+
+            <ul id="listaAmigos"></ul>
+
+        </section>
+
+    </main>
+
+    <!-- Conexión con TypeScript -->
+    <script type="module" src="/src/main.ts"></script>
+
+</body>
+
+</html>
